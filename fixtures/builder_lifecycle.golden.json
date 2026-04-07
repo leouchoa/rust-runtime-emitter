@@ -1,0 +1,139 @@
+[
+  {
+    "b_run_id": "<b_run_1>",
+    "event_type": "b_run_started",
+    "occurred_at": "<ts_1>",
+    "payload": {
+      "b_unit_id": "host_create_event",
+      "label": "Host creates event",
+      "status": "running"
+    },
+    "repo_id": "backend",
+    "schema": "certavia-runtime-event.v1",
+    "service_name": "go-backend",
+    "story_run_id": "sr_test",
+    "trace_id": "trace_test"
+  },
+  {
+    "b_run_id": "<b_run_1>",
+    "builder_run_id": "<builder_run_1>",
+    "event_type": "builder_run_started",
+    "occurred_at": "<ts_2>",
+    "payload": {
+      "builder_key": "event",
+      "label": "Host creates event",
+      "service_name": "go-backend",
+      "status": "running"
+    },
+    "repo_id": "backend",
+    "schema": "certavia-runtime-event.v1",
+    "service_name": "go-backend",
+    "story_run_id": "sr_test",
+    "trace_id": "trace_test"
+  },
+  {
+    "b_run_id": "<b_run_1>",
+    "builder_run_id": "<builder_run_1>",
+    "event_type": "service_call_started",
+    "occurred_at": "<ts_3>",
+    "payload": {
+      "from_service": "go-backend",
+      "metadata": {
+        "observation_mode": "declared",
+        "source": "builder_emitted",
+        "story": "runtime_graph_smoke"
+      },
+      "operation_name": "verify_event_assets",
+      "protocol": "http",
+      "status": "running",
+      "to_service": "rust-media-svc"
+    },
+    "repo_id": "backend",
+    "schema": "certavia-runtime-event.v1",
+    "service_call_id": "<service_call_1>",
+    "service_name": "go-backend",
+    "story_run_id": "sr_test",
+    "trace_id": "trace_test"
+  },
+  {
+    "artifact_instance_id": "event:sr_test:42",
+    "b_run_id": "<b_run_1>",
+    "builder_run_id": "<builder_run_1>",
+    "event_type": "artifact_produced",
+    "occurred_at": "<ts_4>",
+    "payload": {
+      "artifact_type": "event",
+      "business_key": "42",
+      "metadata": {
+        "host_profile_id": 7
+      },
+      "state": "created"
+    },
+    "repo_id": "backend",
+    "schema": "certavia-runtime-event.v1",
+    "service_name": "go-backend",
+    "story_run_id": "sr_test",
+    "trace_id": "trace_test"
+  },
+  {
+    "artifact_instance_id": "event:sr_test:42",
+    "b_run_id": "<b_run_1>",
+    "builder_run_id": "<builder_run_1>",
+    "event_type": "artifact_consumed",
+    "occurred_at": "<ts_5>",
+    "payload": {
+      "artifact_type": "event",
+      "consumption_type": "checkout_input",
+      "metadata": {
+        "business_key": "42"
+      }
+    },
+    "repo_id": "backend",
+    "schema": "certavia-runtime-event.v1",
+    "service_name": "go-backend",
+    "story_run_id": "sr_test",
+    "trace_id": "trace_test"
+  },
+  {
+    "b_run_id": "<b_run_1>",
+    "builder_run_id": "<builder_run_1>",
+    "event_type": "service_call_completed",
+    "occurred_at": "<ts_6>",
+    "payload": {
+      "status": "completed"
+    },
+    "repo_id": "backend",
+    "schema": "certavia-runtime-event.v1",
+    "service_call_id": "<service_call_1>",
+    "service_name": "go-backend",
+    "story_run_id": "sr_test",
+    "trace_id": "trace_test"
+  },
+  {
+    "b_run_id": "<b_run_1>",
+    "builder_run_id": "<builder_run_1>",
+    "event_type": "builder_run_completed",
+    "occurred_at": "<ts_7>",
+    "payload": {
+      "status": "completed"
+    },
+    "repo_id": "backend",
+    "schema": "certavia-runtime-event.v1",
+    "service_name": "go-backend",
+    "story_run_id": "sr_test",
+    "trace_id": "trace_test"
+  },
+  {
+    "b_run_id": "<b_run_1>",
+    "event_type": "b_run_completed",
+    "occurred_at": "<ts_8>",
+    "payload": {
+      "status": "completed"
+    },
+    "repo_id": "backend",
+    "schema": "certavia-runtime-event.v1",
+    "service_name": "go-backend",
+    "story_run_id": "sr_test",
+    "trace_id": "trace_test"
+  }
+]
